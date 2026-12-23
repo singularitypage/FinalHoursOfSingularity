@@ -6,6 +6,7 @@
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
   var clamp = function (v, lo, hi) { lo = lo === undefined ? 0 : lo; hi = hi === undefined ? 1 : hi; return Math.min(hi, Math.max(lo, v)); };
   var smoothstep = function (a, b, v) { var x = clamp((v - a) / (b - a)); return x * x * (3 - 2 * x); };
+  function setHeroStage(stage) { if (heroStep === stage) return; heroStep = stage; heroSteps.forEach(function (item) { item.classList.toggle("is-active", Number(item.getAttribute("data-hero-step")) === stage); }); }
   var I18N = window.FH_I18N || { ru: {}, en: {} };
   var TICKER = window.FH_TICKER || { ru: [], en: [] };
   var lang = doc.dataset.lang === "en" ? "en" : "ru";
@@ -15,6 +16,11 @@
   var header = $("#site-head");
   var hero = $(".fh-hero");
   var heroCue = $(".fh-scroll-cue");
+  var heroPin = $(".fh-hero__pin");
+  var heroSpot = $("#hero-spotlight");
+  var heroSteps = $$("[data-hero-step]");
+  var heroStep = -1;
+  var artCards = $$(".fh-art");
   var archive = $("#archive");
   var archiveTrack = $("#archive-track");
   var archiveViewport = $("#archive-viewport");
@@ -292,17 +298,19 @@
         hero.classList.remove("is-entered");
         hero.style.setProperty("--hp", "0"); hero.style.setProperty("--boy", "1"); hero.style.setProperty("--girl", "1");
         hero.style.setProperty("--cap-in", "1"); hero.style.setProperty("--cue-out", "1");
+        setHeroStage(2);
       } else {
         var pinSpan = Math.max(1, hero.offsetHeight - vh);
         var hp = clamp(-hero.getBoundingClientRect().top / pinSpan);
         var cueOut = smoothstep(.02, .13, hp);
         hero.style.setProperty("--hp", hp.toFixed(4));
-        hero.style.setProperty("--boy", smoothstep(.16, .54, hp).toFixed(4));
-        hero.style.setProperty("--girl", smoothstep(.36, .78, hp).toFixed(4));
+        hero.style.setProperty("--boy", smoothstep(.30, .60, hp).toFixed(4));
+        hero.style.setProperty("--girl", smoothstep(.50, .80, hp).toFixed(4));
         hero.style.setProperty("--cue-out", cueOut.toFixed(4));
-        hero.style.setProperty("--cap-in", smoothstep(.68, .92, hp).toFixed(4));
-        hero.classList.toggle("is-entered", hp >= .16);
+        hero.style.setProperty("--cap-in", smoothstep(.78, .96, hp).toFixed(4));
+        hero.classList.toggle("is-entered", hp >= .14);
         if (heroCue) heroCue.style.pointerEvents = cueOut > .85 ? "none" : "";
+        setHeroStage(hp < .30 ? 0 : hp < .50 ? 1 : 2);
       }
     }
 
@@ -343,6 +351,48 @@
       navLinks[k].classList.toggle("is-active", on);
       if (on) navLinks[k].setAttribute("aria-current", "location"); else navLinks[k].removeAttribute("aria-current");
     }
+    updateArtParallax(vh);
+  }
+
+  function updateArtParallax(vh) {
+    if (!artCards.length) return;
+    if (reduceMQ.matches) {
+      artCards.forEach(function (el) { if (el.style.getPropertyValue("--py")) el.style.removeProperty("--py"); });
+      return;
+    }
+    for (var i = 0; i < artCards.length; i++) {
+      var rect = artCards[i].getBoundingClientRect();
+      if (rect.bottom < -80 || rect.top > vh + 80) continue;
+      var center = rect.top + rect.height * .5;
+      var n = clamp((vh * .5 - center) / vh, -1.2, 1.2);
+      artCards[i].style.setProperty("--py", (n * 12).toFixed(1) + "px");
+    }
+  }
+
+  function setupHeroSpotlight() {
+    if (!heroPin || !heroSpot || !hoverMQ.matches) return;
+    heroPin.addEventListener("pointermove", function (e) {
+      if (reduceMQ.matches) return;
+      var r = heroPin.getBoundingClientRect();
+      heroSpot.style.setProperty("--mx", (((e.clientX - r.left) / r.width) * 100).toFixed(1) + "%");
+      heroSpot.style.setProperty("--my", (((e.clientY - r.top) / r.height) * 100).toFixed(1) + "%");
+    });
+  }
+
+  function setupRipple() {
+    if (reduceMQ.matches || !hoverMQ.matches) return;
+    document.querySelectorAll(".btn").forEach(function (btn) {
+      btn.addEventListener("pointerdown", function (e) {
+        if (e.pointerType === "mouse" && e.button !== 0) return;
+        var r = btn.getBoundingClientRect();
+        var size = Math.max(r.width, r.height) * 2.1;
+        var rp = document.createElement("span"); rp.className = "fh-ripple";
+        rp.style.width = size + "px"; rp.style.height = size + "px";
+        rp.style.left = (e.clientX - r.left) + "px"; rp.style.top = (e.clientY - r.top) + "px";
+        btn.appendChild(rp);
+        window.setTimeout(function () { if (rp.parentNode) rp.parentNode.removeChild(rp); }, 720);
+      });
+    });
   }
 
   function requestScrollUpdate() {
@@ -350,35 +400,15 @@
     scrollRaf = window.requestAnimationFrame(function () { scrollRaf = 0; updateScroll(); });
   }
 
-  function setupPlateViewer() {
-    var dialog = $("#fh-lightbox");
-    if (!dialog || typeof dialog.showModal !== "function") return;
-    var dImg = $("#fh-lightbox-img"), dTitle = $("#fh-lightbox-title"), dText = $("#fh-lightbox-text"), closeBtn = $("#fh-lightbox-close");
-    function closeDialog() { if (dialog.open) dialog.close(); }
-    $$(".fh-plate__zoom").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var fig = btn.closest(".fh-plate"); if (!fig) return;
-        var src = btn.querySelector("img"); var h3 = $("h3", fig); var desc = $(".fh-plate__meta > p:not(.fh-plate__tags)", fig);
-        if (!src) return;
-        dImg.src = src.currentSrc || src.src; dImg.alt = src.alt || "";
-        if (dTitle && h3) dTitle.textContent = h3.textContent;
-        if (dText && desc) dText.textContent = desc.textContent;
-        dialog.showModal();
-      });
-    });
-    if (closeBtn) closeBtn.addEventListener("click", closeDialog);
-    dialog.addEventListener("click", function (e) { if (e.target === dialog) closeDialog(); });
-    dialog.addEventListener("close", function () { dImg.removeAttribute("src"); });
-  }
-
   // Start
   applyLanguage(lang, false);
-  setupPlateViewer();
   setupLanguagePicker();
   setupMobileMenu();
   setupReveals();
   setupTilt();
   setupEmbers();
+  setupHeroSpotlight();
+  setupRipple();
   window.addEventListener("scroll", requestScrollUpdate, { passive: true });
   window.addEventListener("resize", requestScrollUpdate, { passive: true });
   window.addEventListener("load", function () { requestScrollUpdate(); });
