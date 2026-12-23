@@ -1,0 +1,7 @@
+_work/
+assets/refs/
+qa/
+tests/
+node_modules/
+*.log
+.DS_Store

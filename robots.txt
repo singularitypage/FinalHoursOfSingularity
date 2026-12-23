@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singularitypage.github.io/FinalHoursOfSingularity/sitemap.xml
