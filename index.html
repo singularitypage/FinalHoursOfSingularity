@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://singularitypage.github.io/FinalHoursOfSingularity/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preload" as="image" href="assets/img/hero-concept.webp">
+  <link rel="preload" as="image" href="assets/img/hero-bg.webp" imagesrcset="assets/img/hero-bg-sm.webp 768w, assets/img/hero-bg.webp 1536w" imagesizes="100vw">
   <link rel="stylesheet" href="assets/css/site.css?v=2">
   <link rel="stylesheet" href="assets/css/artbook.css?v=1">
   <script>
@@ -91,9 +91,13 @@
     <section class="fh-hero" id="top" aria-labelledby="hero-title">
       <div class="fh-hero__pin" id="hero-pin">
         <div class="fh-hero__bg" aria-hidden="true">
-          <img src="assets/img/hero-concept.webp" width="1600" height="1000" fetchpriority="high" decoding="async" alt="">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/img/hero-bg-sm.webp">
+            <img src="assets/img/hero-bg.webp" width="1536" height="2304" fetchpriority="high" decoding="async" alt="">
+          </picture>
         </div>
         <div class="fh-hero__veil" aria-hidden="true"></div>
+        <div class="fh-hero__beam" aria-hidden="true"></div>
         <canvas class="fh-hero__embers" id="hero-embers" aria-hidden="true"></canvas>
         <div class="fh-hero__copy">
           <p class="hero-eyebrow"><span data-i18n="hero.eyebrow">Артур Шакиров · документальная книга</span></p>
@@ -256,7 +260,7 @@
         <header class="fh-section-head">
           <p class="section-code" data-reveal data-i18n="plates.code">04 — Концепт-листы</p>
           <h2 class="fh-plates__title" id="plates-title" data-reveal style="--delay:.04s"><span class="solid" data-i18n="plates.title1">Нарисовано</span><span class="outline" data-i18n="plates.title2">для книги</span></h2>
-          <p class="fh-section-lead" data-reveal style="--delay:.08s" data-i18n="plates.lead">Город на первом экране, комната Ани, экран выбора и раскадровка — оригинальные концепты, сделанные для этого сайта. Четыре листа из рабочей папки, которой не было в рукописи.</p>
+          <p class="fh-section-lead" data-reveal style="--delay:.08s" data-i18n="plates.lead">Комната Ани, экран выбора и раскадровка — оригинальные концепты, сделанные для этого сайта. Три листа из рабочей папки, которой не было в рукописи.</p>
         </header>
         <div class="fh-plates__grid">
           <figure class="fh-plate fh-plate--room" data-reveal>
@@ -287,7 +291,7 @@
             </figcaption>
           </figure>
         </div>
-        <p class="fh-plates__foot" data-reveal data-i18n="plates.foot">Лист 001 — «Город до сигнала» — уже на первом экране. Листы 002–004 — ниже.</p>
+        <p class="fh-plates__foot" data-reveal data-i18n="plates.foot">Листы 002–004 · оригинальные концепты Archive Edition.</p>
       </div>
     </section>
 

@@ -231,14 +231,14 @@
       grd.addColorStop(1, "rgba(" + rgb + ",0)");
       g.fillStyle = grd; g.fillRect(0, 0, 32, 32); return c;
     }
-    var warm = makeSprite("255,104,44"), pale = makeSprite("255,180,102");
+    var gold = makeSprite("255,193,92"), ice = makeSprite("129,228,255");
     function spawn(p, initial) {
       p.x = W * .5 + (Math.random() + Math.random() - 1) * W * .37;
       p.y = initial ? Math.random() * H * .96 : H + 10 + Math.random() * 50;
       p.size = (W < 600 ? 10 : 14) + Math.random() * (W < 600 ? 16 : 26);
-      p.speed = 7 + Math.random() * 16; p.drift = 5 + Math.random() * 13;
-      p.phase = Math.random() * Math.PI * 2; p.alpha = .10 + Math.random() * .34;
-      p.sprite = Math.random() < .72 ? warm : pale;
+      p.speed = 10 + Math.random() * 24; p.drift = 5 + Math.random() * 13;
+      p.phase = Math.random() * Math.PI * 2; p.alpha = .14 + Math.random() * .5;
+      p.sprite = Math.random() < .77 ? gold : ice;
     }
     function resize() {
       var r = canvas.getBoundingClientRect();
@@ -246,7 +246,7 @@
       W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
       canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      particles = []; var count = W < 600 ? 10 : 22;
+      particles = []; var count = W < 600 ? 14 : 30;
       for (var i = 0; i < count; i++) { var p = {}; spawn(p, true); particles.push(p); }
       if (reduceMQ.matches) ctx.clearRect(0, 0, W, H);
     }
@@ -297,11 +297,11 @@
         var hp = clamp(-hero.getBoundingClientRect().top / pinSpan);
         var cueOut = smoothstep(.02, .13, hp);
         hero.style.setProperty("--hp", hp.toFixed(4));
-        hero.style.setProperty("--boy", smoothstep(.30, .62, hp).toFixed(4));
-        hero.style.setProperty("--girl", smoothstep(.48, .80, hp).toFixed(4));
+        hero.style.setProperty("--boy", smoothstep(.16, .54, hp).toFixed(4));
+        hero.style.setProperty("--girl", smoothstep(.36, .78, hp).toFixed(4));
         hero.style.setProperty("--cue-out", cueOut.toFixed(4));
-        hero.style.setProperty("--cap-in", smoothstep(.74, .94, hp).toFixed(4));
-        hero.classList.toggle("is-entered", hp >= .18);
+        hero.style.setProperty("--cap-in", smoothstep(.68, .92, hp).toFixed(4));
+        hero.classList.toggle("is-entered", hp >= .16);
         if (heroCue) heroCue.style.pointerEvents = cueOut > .85 ? "none" : "";
       }
     }
