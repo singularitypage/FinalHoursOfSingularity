@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d">
+<title id="t">Раскадровка «Первое сообщение» — оригинальный концепт-лист</title><desc id="d">Шесть кадров истории: ночной телефон, сообщение, дождь, свеча, горизонт и следующая страница.</desc>
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#30261f" opacity=".25"/></pattern><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch" seed="13"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .6"/></feComponentTransfer></filter><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5e8d4"/><stop offset="1" stop-color="#e9c5a4"/></linearGradient><linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#233b47"/><stop offset="1" stop-color="#142733"/></linearGradient><clipPath id="scene1"><rect width="470" height="312"/></clipPath><clipPath id="scene3"><rect y="48" width="470" height="264"/></clipPath></defs>
+<rect width="1600" height="1000" fill="#f3ede3"/><rect width="1600" height="1000" fill="url(#dots)" opacity=".55"/>
+<g transform="translate(60 116)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">01</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">23:47 / СВЕТ ЭКРАНА</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">WIDE · 00:02</text>
+<g clip-path="url(#scene1)">
+<rect width="470" height="312" fill="#18191b"/><rect x="26" y="52" width="138" height="164" fill="#203541" stroke="#697d87" stroke-width="2"/><g stroke="#8ea6b0" stroke-width="1" opacity=".5"><line x1="34" y1="64" x2="58" y2="94"/><line x1="67" y1="57" x2="95" y2="97"/><line x1="112" y1="64" x2="136" y2="94"/><line x1="36" y1="118" x2="66" y2="156"/><line x1="86" y1="110" x2="115" y2="150"/><line x1="134" y1="118" x2="154" y2="146"/><line x1="52" y1="174" x2="79" y2="207"/><line x1="117" y1="163" x2="143" y2="198"/></g><line x1="95" y1="52" x2="95" y2="216" stroke="#9cafb7" stroke-width="2"/><line x1="26" y1="132" x2="164" y2="132" stroke="#9cafb7" stroke-width="2"/>
+<circle cx="352" cy="168" r="126" fill="#ff6a2a" opacity=".12"/><rect x="273" y="286" width="170" height="48" fill="#25272a"/><rect x="304" y="98" width="112" height="190" rx="12" fill="#100f10" stroke="#6d6c67" stroke-width="1.4"/><rect x="311" y="106" width="98" height="170" rx="8" fill="#ff5a1f"/><text x="324" y="127" font-family="Cascadia Code,Consolas,monospace" font-size="9" fill="#35180d">23:47</text><rect x="324" y="142" width="66" height="23" rx="4" fill="#1e1c19" opacity=".9"/><rect x="324" y="190" width="54" height="7" fill="#8e2e11"/><rect x="324" y="205" width="70" height="7" fill="#8e2e11"/><rect x="324" y="239" width="75" height="21" rx="4" fill="#fcdcc3"/>
+<circle cx="216" cy="168" r="31" fill="#0e0f11" stroke="#ff8552" stroke-width="2"/><path d="M164 292 C164 241 185 213 216 213 C247 213 268 244 270 292 Z" fill="#111214" stroke="#72767a" stroke-width="1.3"/><path d="M249 236 Q280 254 307 264" fill="none" stroke="#7f8184" stroke-width="9" stroke-linecap="round"/><path d="M201 151 Q213 130 238 144" fill="none" stroke="#ed7f4e" stroke-width="2"/>
+</g>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Комната. 23:47</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">WIDE · 00:02</text></g>
+<g transform="translate(565 116)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">02</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">СООБЩЕНИЕ</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">CLOSE-UP · 00:05</text>
+<rect x="128" y="44" width="214" height="250" rx="25" fill="#142731" stroke="#2b211b" stroke-width="2.5"/><rect x="136" y="52" width="198" height="234" rx="19" fill="#17323e"/><text x="154" y="79" font-family="Cascadia Code,Consolas,monospace" font-size="8.5" fill="#aac0ca" letter-spacing="1.2">НЕИЗВЕСТНЫЙ</text><rect x="151" y="94" width="165" height="58" rx="5" fill="#ff5a1f"/><text x="163" y="118" font-family="Georgia,serif" font-size="15" fill="#25130c">Ты ещё не спишь?</text><text x="163" y="138" font-family="Cascadia Code,Consolas,monospace" font-size="8" fill="#4c1f0e">23:47</text><rect x="179" y="168" width="143" height="42" rx="5" fill="#e9dfcf"/><text x="310" y="194" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#1d1712">Не сплю.</text><rect x="148" y="233" width="171" height="30" rx="15" fill="none" stroke="#e7dfd0" stroke-opacity=".4"/><text x="165" y="252" font-family="Cascadia Code,Consolas,monospace" font-size="8" fill="#d6e0e4" letter-spacing=".6">написать ответ...</text><circle cx="301" cy="248" r="8" fill="#ff5a1f"/><path d="M297 248 H305 M302 244 L306 248 L302 252" fill="none" stroke="#1e130e" stroke-width="1.4"/>
+<g fill="none" stroke="#b54a20" stroke-width="1.2"><path d="M88 110 H110 M88 110 V134"/><path d="M382 227 H361 M382 227 V205"/></g><text x="54" y="100" font-family="Cascadia Code,Consolas,monospace" font-size="8.5" fill="#8e3e1d" letter-spacing="1">КРУПНЕЕ</text><text x="392" y="204" font-family="Cascadia Code,Consolas,monospace" font-size="8.5" fill="#8e3e1d" letter-spacing="1">ТИШЕ</text>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Одно сообщение</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">CLOSE-UP · 00:05</text></g>
+<g transform="translate(1070 116)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">03</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">ДОЖДЬ</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">TWO-SHOT · 00:08</text>
+<g clip-path="url(#scene3)"><rect x="0" y="48" width="470" height="264" fill="url(#night)"/><g fill="#142732">
+<rect x="-8" y="112" width="32" height="250" opacity=".6"/>
+<rect x="54" y="123" width="41" height="250" opacity=".6"/>
+<rect x="116" y="134" width="50" height="250" opacity=".6"/>
+<rect x="178" y="145" width="39" height="250" opacity=".6"/>
+<rect x="240" y="156" width="48" height="250" opacity=".6"/>
+<rect x="302" y="121" width="37" height="250" opacity=".6"/>
+<rect x="364" y="132" width="46" height="250" opacity=".6"/>
+<rect x="426" y="143" width="35" height="250" opacity=".6"/>
+</g><g stroke="#dbe9ea" stroke-width="1.1" opacity=".45">
+<line x1="0" y1="55" x2="-15" y2="94"/>
+<line x1="61" y1="92" x2="46" y2="131"/>
+<line x1="122" y1="129" x2="107" y2="168"/>
+<line x1="183" y1="166" x2="168" y2="205"/>
+<line x1="244" y1="203" x2="229" y2="242"/>
+<line x1="305" y1="60" x2="290" y2="99"/>
+<line x1="366" y1="97" x2="351" y2="136"/>
+<line x1="427" y1="134" x2="412" y2="173"/>
+<line x1="18" y1="171" x2="3" y2="210"/>
+<line x1="79" y1="208" x2="64" y2="247"/>
+<line x1="140" y1="65" x2="125" y2="104"/>
+<line x1="201" y1="102" x2="186" y2="141"/>
+<line x1="262" y1="139" x2="247" y2="178"/>
+<line x1="323" y1="176" x2="308" y2="215"/>
+<line x1="384" y1="213" x2="369" y2="252"/>
+<line x1="445" y1="70" x2="430" y2="109"/>
+<line x1="36" y1="107" x2="21" y2="146"/>
+<line x1="97" y1="144" x2="82" y2="183"/>
+<line x1="158" y1="181" x2="143" y2="220"/>
+<line x1="219" y1="218" x2="204" y2="257"/>
+<line x1="280" y1="75" x2="265" y2="114"/>
+<line x1="341" y1="112" x2="326" y2="151"/>
+<line x1="402" y1="149" x2="387" y2="188"/>
+<line x1="463" y1="186" x2="448" y2="225"/>
+<line x1="54" y1="223" x2="39" y2="262"/>
+<line x1="115" y1="80" x2="100" y2="119"/>
+<line x1="176" y1="117" x2="161" y2="156"/>
+<line x1="237" y1="154" x2="222" y2="193"/>
+</g>
+<path d="M148 207 Q235 106 322 207 Z" fill="#ff5a1f" stroke="#14110e" stroke-width="2.5"/><path d="M146 207 Q180 193 194 214 M202 211 Q235 195 265 213 M277 214 Q298 195 323 207" fill="none" stroke="#2b211b" stroke-width="1.5"/><line x1="235" y1="207" x2="235" y2="299" stroke="#f3e9da" stroke-width="2.5"/><path d="M235 299 Q235 311 224 309" fill="none" stroke="#f3e9da" stroke-width="2.5"/>
+<circle cx="199" cy="208" r="18" fill="#141313"/><path d="M163 300 C164 251 179 230 199 230 C222 230 238 255 240 300 Z" fill="#141313"/><path d="M193 190 Q201 179 212 190" fill="none" stroke="#c9dce1" stroke-width="2"/><circle cx="271" cy="217" r="17" fill="#141313"/><path d="M244 300 C246 254 260 238 275 238 C294 238 308 260 308 300 Z" fill="#201b19"/><path d="M259 203 Q271 191 282 204 M249 231 Q254 249 250 267 M297 232 Q291 253 297 267" fill="none" stroke="#cf8a5d" stroke-width="2"/>
+</g>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Один зонт</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">TWO-SHOT · 00:08</text></g>
+<g transform="translate(60 540)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">04</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">СВЕЧА</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">TWO-SHOT · 00:11</text>
+<rect width="470" height="312" fill="#f8f0e4"/><circle cx="235" cy="150" r="122" fill="#ff9a5a" opacity=".16"/><circle cx="235" cy="150" r="82" fill="#ff9a5a" opacity=".12"/>
+<path d="M70 312 C70 248 99 209 136 195 C161 185 176 132 166 93 C195 72 236 88 238 125 C244 167 207 189 219 226 C240 249 244 280 243 312 Z" fill="#15242c"/><path d="M400 312 C402 247 374 215 338 203 C309 193 295 136 307 91 C276 72 238 92 236 130 C229 164 268 190 254 225 C238 254 233 277 233 312 Z" fill="#2b2b2a"/>
+<path d="M172 118 Q183 99 199 114" fill="none" stroke="#ff8b58" stroke-width="2"/><path d="M326 118 Q315 99 300 114" fill="none" stroke="#ffb17a" stroke-width="2"/>
+<rect x="197" y="244" width="76" height="24" rx="4" fill="#c6a27b" stroke="#2b211b" stroke-width="2"/><line x1="235" y1="244" x2="235" y2="206" stroke="#2b211b" stroke-width="5"/><path d="M235 207 C219 196 230 181 235 170 C241 182 251 195 235 207 Z" fill="#ff6a2a" stroke="#2b211b" stroke-width="1.5"/><path d="M223 243 h24" stroke="#f9e6c6" stroke-width="2"/>
+<path d="M84 263 Q91 250 105 252 L119 257 L128 274 L82 274 Z" fill="#f6e6d0" stroke="#2b211b" stroke-width="2"/><path d="M360 264 Q369 251 383 254 L397 260 L402 276 L354 276 Z" fill="#f6e6d0" stroke="#2b211b" stroke-width="2"/><line x1="72" y1="277" x2="410" y2="277" stroke="#2b211b" stroke-width="2"/>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Двое за столом</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">TWO-SHOT · 00:11</text></g>
+<g transform="translate(565 540)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">05</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">ГОРИЗОНТ</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">WIDE · 00:14</text>
+<rect width="470" height="312" fill="url(#dusk)"/><circle cx="235" cy="120" r="92" fill="#ff7b3a"/><circle cx="235" cy="120" r="112" fill="none" stroke="#ff6a2a" stroke-width="1.3" stroke-dasharray="2 9"/><g fill="#ccb395">
+<rect x="-15" y="190" width="20" height="120"/>
+<rect x="27" y="161" width="43" height="149"/>
+<rect x="69" y="132" width="36" height="178"/>
+<rect x="111" y="163" width="29" height="147"/>
+<rect x="153" y="134" width="22" height="176"/>
+<rect x="195" y="165" width="45" height="145"/>
+<rect x="237" y="136" width="38" height="174"/>
+<rect x="279" y="167" width="31" height="143"/>
+<rect x="321" y="138" width="24" height="172"/>
+<rect x="363" y="169" width="47" height="141"/>
+<rect x="405" y="140" width="40" height="170"/>
+<rect x="447" y="171" width="33" height="139"/>
+</g>
+<circle cx="235" cy="179" r="49" fill="none" stroke="#2b211b" stroke-width="3"/><circle cx="235" cy="179" r="34" fill="#f0d6b3" stroke="#2b211b" stroke-width="2"/><circle cx="235" cy="179" r="24" fill="#ff6a2a" stroke="#2b211b" stroke-width="2"/><path d="M235 206 C221 190 223 162 235 150 C247 162 249 190 235 206 Z" fill="#231b16"/>
+<path d="M0 250 Q235 228 470 250 L470 312 H0 Z" fill="#eadbca"/><path d="M214 312 L230 235 H240 L256 312 Z" fill="#f4e8d7" stroke="#2b211b" stroke-width="1" opacity=".8"/>
+<circle cx="193" cy="226" r="16" fill="#1e1b19"/><path d="M165 312 L169 252 Q193 235 216 252 L219 312 Z" fill="#1e1b19"/><circle cx="277" cy="230" r="15" fill="#1e1b19"/><path d="M251 312 L254 256 Q277 240 299 257 L304 312 Z" fill="#24211f"/><path d="M263 219 Q278 211 291 223" fill="none" stroke="#ad6c43" stroke-width="2"/>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Перед горизонтом</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">WIDE · 00:14</text></g>
+<g transform="translate(1070 540)"><rect x="0" y="0" width="470" height="360" fill="#fbf6ee" stroke="#2b211b" stroke-width="2.5"/>
+<text x="22" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="11" fill="#c14a1b" letter-spacing="1.3">06</text><text x="56" y="28" font-family="Cascadia Code,Consolas,monospace" font-size="10.5" fill="#2b211b" letter-spacing="1.3">СЛЕДУЮЩАЯ СТРАНИЦА</text><text x="448" y="28" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9.5" fill="#2b211b" opacity=".6">INSERT · 00:18</text>
+<rect width="470" height="312" fill="#fbf6ed"/><g transform="rotate(-5 235 164)"><path d="M85 202 C141 190 186 172 235 135 L235 250 C183 287 143 302 85 309 Z" fill="#f4ead9" stroke="#2b211b" stroke-width="2.3"/><path d="M235 135 C286 174 331 190 385 199 L383 307 C329 298 285 282 235 250 Z" fill="#fffaf0" stroke="#2b211b" stroke-width="2.3"/><line x1="235" y1="135" x2="235" y2="250" stroke="#2b211b" stroke-width="2"/></g>
+<g stroke="#2b211b" stroke-width="1.3" opacity=".42"><line x1="112" y1="216" x2="218" y2="190"/><line x1="112" y1="230" x2="218" y2="204"/><line x1="112" y1="244" x2="198" y2="222"/><line x1="112" y1="258" x2="208" y2="232"/><line x1="256" y1="189" x2="356" y2="213"/><line x1="256" y1="203" x2="356" y2="227"/><line x1="256" y1="217" x2="330" y2="237"/></g>
+<g transform="translate(356 113) rotate(8)"><rect x="-22" y="-24" width="44" height="52" fill="#ff5a1f" stroke="#2b211b" stroke-width="1.5"/><text x="0" y="3" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="7.5" fill="#24140d">NEXT</text><text x="0" y="15" text-anchor="middle" font-family="Cascadia Code,Consolas,monospace" font-size="7.5" fill="#24140d">PAGE</text></g>
+<path d="M377 279 L386 300 L396 291 L408 309 L415 304 L402 286 L420 284 Z" fill="#1d1814"/>
+<line x1="0" y1="312" x2="470" y2="312" stroke="#2b211b" stroke-width="1.5"/><text x="22" y="343" font-family="Bahnschrift,Arial Narrow,sans-serif" font-size="19" font-weight="700" letter-spacing=".8" fill="#1c1612">Дальше — целая вселенная</text><text x="448" y="343" text-anchor="end" font-family="Cascadia Code,Consolas,monospace" font-size="9" letter-spacing="1" fill="#2b211b" opacity=".65">INSERT · 00:18</text></g>
+<g font-family="Cascadia Code,Consolas,monospace" fill="#2b211b" letter-spacing="1.8"><text x="48" y="54" font-size="11.5">PLATE 004 · STORYBOARD / FIRST PASS</text><text x="1352" y="54" text-anchor="end" font-size="11.5">6 FRAMES · 00:00—00:18</text><text x="48" y="958" font-size="9.5" opacity=".58">CONCEPT STUDY · NOT FINAL</text><text x="1346" y="958" text-anchor="end" font-size="9.5" opacity=".58">SHEET 4 OF 4 · 6 SHOTS</text><path d="M28 70 V28 H82 M1318 28 H1372 V70 M28 930 V972 H82 M1318 972 H1372 V930" fill="none" stroke="#2b211b" stroke-width="1.2" opacity=".65"/></g>
+<rect width="1600" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+</svg>
